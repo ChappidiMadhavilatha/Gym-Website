@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PowerFlex Gym — Strength • Cardio • Wellness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">PowerFlex</a>
+      <nav class="main-nav" id="main-nav">
+        <a href="#facilities">Facilities</a>
+        <a href="#services">Services</a>
+        <a href="#plans">Plans</a>
+        <a href="#realtime">Realtime</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>Strength. Cardio. Wellness.</h1>
+        <p>Join PowerFlex Gym — modern equipment, expert trainers, flexible plans.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#plans">View Plans</a>
+          <a class="btn" href="#contact">Get Started</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="facilities" class="section">
+      <div class="container">
+        <h2>Facilities</h2>
+        <p class="muted">Everything you need to reach your goals.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-visual cardio">🏃</div>
+            <h3>Cardio Zone</h3>
+            <p>Treadmills, bikes, and rowers with performance tracking.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-visual weights">🏋️</div>
+            <h3>Weights Area</h3>
+            <p>Free weights, squat racks, and Olympic platforms.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-visual studio">🧘</div>
+            <h3>Studio</h3>
+            <p>Group classes for yoga, HIIT, and functional training.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-visual spa">💧</div>
+            <h3>Recovery & Sauna</h3>
+            <p>Steam, sauna and recovery tools to help you unwind.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2>Services</h2>
+        <p class="muted">Personalized support and classes.</p>
+        <ul class="services-list">
+          <li><strong>Personal Training</strong> — One-on-one plans and coaching.</li>
+          <li><strong>Nutrition Planning</strong> — Meal guidance from experts.</li>
+          <li><strong>Group Classes</strong> — From beginner to advanced formats.</li>
+          <li><strong>Online Coaching</strong> — Virtual sessions and tracking.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="plans" class="section">
+      <div class="container">
+        <h2>Membership Plans</h2>
+        <p class="muted">Flexible billing — switch anytime.</p>
+
+        <div class="pricing-toggle">
+          <span class="muted">Billing:</span>
+          <button id="toggleBilling" class="toggle">Monthly</button>
+        </div>
+
+        <div class="cards pricing">
+          <article class="card plan">
+            <h3>Basic</h3>
+            <p class="price" data-month="19" data-year="190">$19<span>/mo</span></p>
+            <ul>
+              <li>Access to gym equipment</li>
+              <li>Locker access</li>
+            </ul>
+            <a class="btn" href="#contact">Join Basic</a>
+          </article>
+
+          <article class="card plan popular">
+            <h3>Pro</h3>
+            <p class="price" data-month="39" data-year="390">$39<span>/mo</span></p>
+            <ul>
+              <li>Everything in Basic</li>
+              <li>Unlimited group classes</li>
+              <li>1x free personal training session</li>
+            </ul>
+            <a class="btn primary" href="#contact">Join Pro</a>
+          </article>
+
+          <article class="card plan">
+            <h3>Elite</h3>
+            <p class="price" data-month="69" data-year="690">$69<span>/mo</span></p>
+            <ul>
+              <li>Everything in Pro</li>
+              <li>Unlimited PT sessions (discounted)</li>
+              <li>Nutrition plan</li>
+            </ul>
+            <a class="btn" href="#contact">Join Elite</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="realtime" class="section alt realtime">
+      <div class="container">
+        <h2>Realtime Demo</h2>
+        <p class="muted">A small demo simulating live updates (no backend required).</p>
+
+        <div class="pricing-toggle">
+          <button id="startSim" class="toggle">Start Simulation</button>
+          <button id="stopSim" class="toggle" style="margin-left:.5rem;">Stop</button>
+        </div>
+
+        <div class="live-grid">
+          <div class="live-card">
+            <div class="muted">Live Occupancy</div>
+            <div class="live-number" id="occupancy">0</div>
+            <div class="muted">people currently in the gym</div>
+          </div>
+
+          <div class="live-card">
+            <div class="muted">Live Class Feed</div>
+            <div class="feed" id="classFeed" aria-live="polite"></div>
+          </div>
+
+          <div class="live-card">
+            <div class="muted">Trainer Availability</div>
+            <div id="trainers" style="display:flex;gap:.5rem;margin-top:.5rem;">
+              <span class="status online">Alex</span>
+              <span class="status online">Rita</span>
+              <span class="status offline">Sam</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container">
+        <h2>About PowerFlex</h2>
+        <p>We focus on safe training, measurable progress, and a welcoming community. Coaches are certified and here to help you progress.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact & Join</h2>
+        <p class="muted">Ask a question or request a trial pass.</p>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+            <input type="email" id="email" name="email" placeholder="Email" required>
+          </div>
+          <div class="form-row">
+            <select id="planSelect" name="plan">
+              <option value="basic">Basic</option>
+              <option value="pro" selected>Pro</option>
+              <option value="elite">Elite</option>
+            </select>
+            <input type="tel" id="phone" name="phone" placeholder="Phone (optional)">
+          </div>
+          <textarea id="message" name="message" rows="4" placeholder="Message (optional)"></textarea>
+          <div class="form-row form-actions">
+            <button type="submit" class="btn primary">Send Request</button>
+            <div id="formMsg" class="muted" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> PowerFlex Gym</div>
+      <div class="muted">Made with dedication to fitness</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
